@@ -19,7 +19,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSET = os.path.dirname(SITE)                                   # 90_자산
-COVERS = os.path.join(ASSET, "표지", "v4_권별_20261118")
+COVERS = os.path.join(ASSET, "표지", "v5_차별점_20261129")
 
 CFG = json.load(io.open(os.path.join(SITE, "data", "config.json"), encoding="utf-8"))
 APPS = json.load(io.open(os.path.join(SITE, "data", "apps.json"), encoding="utf-8"))["items"]
